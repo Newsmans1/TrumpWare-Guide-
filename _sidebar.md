@@ -1,0 +1,3 @@
+- [Home](/)
+- [Installation](install.md)
+- [Usage](usage.md)
